@@ -8,12 +8,17 @@ requirements = []
 [contracts.contributor-authority-registry]
 path = 'contracts/contributor-authority-registry.clar'
 clarity_version = 3
-epoch = 'latest'
+epoch = '3.2'
 
 [contracts.project-registry]
 path = 'contracts/project-registry.clar'
 clarity_version = 3
 epoch = '3.2'
+
+[contracts.release-provenance-log]
+path = 'contracts/release-provenance-log.clar'
+clarity_version = 3
+epoch = 'latest'
 [repl.analysis]
 passes = ['check_checker']
 
