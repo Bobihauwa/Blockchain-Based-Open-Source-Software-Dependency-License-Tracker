@@ -5,9 +5,25 @@ authors = []
 telemetry = false
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
-# epoch = "latest"
+[contracts.project-registry]
+path = "contracts/project-registry.clar"
+epoch = "latest"
+
+[contracts.contributor-authority-registry]
+path = "contracts/contributor-authority-registry.clar"
+epoch = "latest"
+
+[contracts.dependency-tracker]
+path = "contracts/dependency-tracker.clar"
+epoch = "latest"
+
+[contracts.license-metadata-compliance]
+path = "contracts/license-metadata-compliance.clar"
+epoch = "latest"
+
+[contracts.release-provenance-log]
+path = "contracts/release-provenance-log.clar"
+epoch = "latest"
 
 [repl.analysis]
 passes = ["check_checker"]
